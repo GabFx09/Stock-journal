@@ -1,25 +1,12 @@
 {
-  "tanggal": "2026-11-30",
-  "hari_ini_label": "Senin, 30 November 2026",
-  "jam_update": "2026-11-30 07:02 WIB",
-  "total_event": 10,
+  "tanggal": "2026-12-01",
+  "hari_ini_label": "Selasa, 1 Desember 2026",
+  "jam_update": "2026-12-01 07:03 WIB",
+  "total_event": 9,
   "event_tinggi": 0,
-  "weekend_mode": true,
-  "catatan": "Hari ini (Senin) tidak ada event USD baru. Menampilkan event hari kerja berikutnya.",
+  "weekend_mode": false,
+  "catatan": "",
   "hari_ini": [
-    {
-      "waktu": "— ET",
-      "event": "Chicago PMI",
-      "event_id": "Indeks Manajer Pembelian (PMI)",
-      "dampak": "Rendah",
-      "dampak_en": "Low",
-      "mata_uang": "USD",
-      "aktual": "—",
-      "perkiraan": "54.2",
-      "sebelumnya": "55.3",
-      "dampak_saham": "PMI > 50 = ekspansi (bullish); PMI < 50 = kontraksi (bearish)",
-      "tanggal_label": "Hari Ini"
-    },
     {
       "waktu": "— ET",
       "event": "Final Manufacturing PMI",
@@ -31,7 +18,7 @@
       "perkiraan": "54.5",
       "sebelumnya": "54.5",
       "dampak_saham": "PMI > 50 = ekspansi (bullish); PMI < 50 = kontraksi (bearish)",
-      "tanggal_label": "Besok (2026-12-01)"
+      "tanggal_label": "Hari Ini"
     },
     {
       "waktu": "— ET",
@@ -41,10 +28,10 @@
       "dampak_en": "Medium",
       "mata_uang": "USD",
       "aktual": "—",
-      "perkiraan": "55.2",
+      "perkiraan": "55.0",
       "sebelumnya": "55.5",
       "dampak_saham": "PMI > 50 = ekspansi (bullish); PMI < 50 = kontraksi (bearish)",
-      "tanggal_label": "Besok (2026-12-01)"
+      "tanggal_label": "Hari Ini"
     },
     {
       "waktu": "— ET",
@@ -54,10 +41,10 @@
       "dampak_en": "Medium",
       "mata_uang": "USD",
       "aktual": "—",
-      "perkiraan": "7.49M",
+      "perkiraan": "7.44M",
       "sebelumnya": "7.52M",
       "dampak_saham": "Pantau reaksi pasar — volatilitas mungkin terjadi",
-      "tanggal_label": "Besok (2026-12-01)"
+      "tanggal_label": "Hari Ini"
     },
     {
       "waktu": "— ET",
@@ -67,10 +54,10 @@
       "dampak_en": "Low",
       "mata_uang": "USD",
       "aktual": "—",
-      "perkiraan": "0.8%",
+      "perkiraan": "0.7%",
       "sebelumnya": "-1.9%",
       "dampak_saham": "Pantau reaksi pasar — volatilitas mungkin terjadi",
-      "tanggal_label": "Besok (2026-12-01)"
+      "tanggal_label": "Hari Ini"
     },
     {
       "waktu": "— ET",
@@ -83,7 +70,7 @@
       "perkiraan": "—",
       "sebelumnya": "—",
       "dampak_saham": "Rate hike → negatif saham; Rate cut / dovish → sangat positif",
-      "tanggal_label": "Besok (2026-12-01)"
+      "tanggal_label": "Hari Ini"
     },
     {
       "waktu": "— ET",
@@ -93,10 +80,10 @@
       "dampak_en": "Low",
       "mata_uang": "USD",
       "aktual": "—",
-      "perkiraan": "71.1",
+      "perkiraan": "71.4",
       "sebelumnya": "75.2",
       "dampak_saham": "ISM tinggi → manufaktur/jasa kuat → positif ekonomi AS",
-      "tanggal_label": "Besok (2026-12-01)"
+      "tanggal_label": "Hari Ini"
     },
     {
       "waktu": "— ET",
@@ -109,7 +96,7 @@
       "perkiraan": "49.3",
       "sebelumnya": "48.5",
       "dampak_saham": "ISM tinggi → manufaktur/jasa kuat → positif ekonomi AS",
-      "tanggal_label": "Besok (2026-12-01)"
+      "tanggal_label": "Hari Ini"
     },
     {
       "waktu": "— ET",
@@ -119,10 +106,10 @@
       "dampak_en": "Low",
       "mata_uang": "USD",
       "aktual": "—",
-      "perkiraan": "15.7M",
+      "perkiraan": "15.8M",
       "sebelumnya": "15.5M",
       "dampak_saham": "Pantau reaksi pasar — volatilitas mungkin terjadi",
-      "tanggal_label": "Besok (2026-12-01)"
+      "tanggal_label": "Hari Ini"
     },
     {
       "waktu": "— ET",
@@ -135,7 +122,7 @@
       "perkiraan": "—",
       "sebelumnya": "—",
       "dampak_saham": "Pantau reaksi pasar — volatilitas mungkin terjadi",
-      "tanggal_label": "Besok (2026-12-01)"
+      "tanggal_label": "Hari Ini"
     }
   ]
 }

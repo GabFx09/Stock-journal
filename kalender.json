@@ -1,38 +1,12 @@
 {
-  "tanggal": "2026-12-02",
-  "hari_ini_label": "Rabu, 2 Desember 2026",
-  "jam_update": "2026-12-02 07:03 WIB",
-  "total_event": 8,
+  "tanggal": "2026-12-03",
+  "hari_ini_label": "Kamis, 3 Desember 2026",
+  "jam_update": "2026-12-03 07:02 WIB",
+  "total_event": 6,
   "event_tinggi": 0,
-  "weekend_mode": true,
-  "catatan": "Hari ini (Rabu) tidak ada event USD baru. Menampilkan event hari kerja berikutnya.",
+  "weekend_mode": false,
+  "catatan": "",
   "hari_ini": [
-    {
-      "waktu": "— ET",
-      "event": "ADP Non-Farm Employment Change",
-      "event_id": "Penggajian Non-Pertanian ADP",
-      "dampak": "Rendah",
-      "dampak_en": "Low",
-      "mata_uang": "USD",
-      "aktual": "—",
-      "perkiraan": "80K",
-      "sebelumnya": "86K",
-      "dampak_saham": "Di atas ekspektasi → S&P naik; Di bawah → S&P turun",
-      "tanggal_label": "Hari Ini"
-    },
-    {
-      "waktu": "— ET",
-      "event": "Crude Oil Inventories",
-      "event_id": "Stok Minyak Mentah AS (EIA)",
-      "dampak": "Rendah",
-      "dampak_en": "Low",
-      "mata_uang": "USD",
-      "aktual": "—",
-      "perkiraan": "1.0M",
-      "sebelumnya": "1.1M",
-      "dampak_saham": "Stok naik → harga energi turun → positif sektor konsumer",
-      "tanggal_label": "Hari Ini"
-    },
     {
       "waktu": "— ET",
       "event": "Challenger Job Cuts y/y",
@@ -44,7 +18,7 @@
       "perkiraan": "—",
       "sebelumnya": "-71.3%",
       "dampak_saham": "Pantau reaksi pasar — volatilitas mungkin terjadi",
-      "tanggal_label": "Besok (2026-12-03)"
+      "tanggal_label": "Hari Ini"
     },
     {
       "waktu": "— ET",
@@ -57,7 +31,7 @@
       "perkiraan": "192K",
       "sebelumnya": "189K",
       "dampak_saham": "Pengangguran naik → pasar khawatir; Pengangguran turun → ekonomi sehat",
-      "tanggal_label": "Besok (2026-12-03)"
+      "tanggal_label": "Hari Ini"
     },
     {
       "waktu": "— ET",
@@ -70,7 +44,7 @@
       "perkiraan": "54.7",
       "sebelumnya": "54.7",
       "dampak_saham": "PMI > 50 = ekspansi (bullish); PMI < 50 = kontraksi (bearish)",
-      "tanggal_label": "Besok (2026-12-03)"
+      "tanggal_label": "Hari Ini"
     },
     {
       "waktu": "— ET",
@@ -83,7 +57,7 @@
       "perkiraan": "54.6",
       "sebelumnya": "54.5",
       "dampak_saham": "PMI > 50 = ekspansi (bullish); PMI < 50 = kontraksi (bearish)",
-      "tanggal_label": "Besok (2026-12-03)"
+      "tanggal_label": "Hari Ini"
     },
     {
       "waktu": "— ET",
@@ -96,7 +70,7 @@
       "perkiraan": "0.4%",
       "sebelumnya": "1.8%",
       "dampak_saham": "Pantau reaksi pasar — volatilitas mungkin terjadi",
-      "tanggal_label": "Besok (2026-12-03)"
+      "tanggal_label": "Hari Ini"
     },
     {
       "waktu": "— ET",
@@ -106,10 +80,10 @@
       "dampak_en": "Low",
       "mata_uang": "USD",
       "aktual": "—",
-      "perkiraan": "-21B",
+      "perkiraan": "-22B",
       "sebelumnya": "-24B",
       "dampak_saham": "Stok naik → harga energi turun → positif sektor konsumer",
-      "tanggal_label": "Besok (2026-12-03)"
+      "tanggal_label": "Hari Ini"
     }
   ]
 }
